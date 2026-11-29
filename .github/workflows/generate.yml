@@ -2,7 +2,7 @@ name: Adult Swim + Vidaa + Samsung + Whale + Vizio + Local Now + Xumo + LG + STI
 
 on:
   schedule:
-    - cron: "0 */2 * * *"
+    - cron: "0 */1 * * *"
   workflow_dispatch:
     inputs:
       skip_epg:
