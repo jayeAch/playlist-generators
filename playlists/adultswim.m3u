@@ -3,8 +3,6 @@
 https://adultswim-vodlive.cdn.turner.com/live/rick-and-morty/stream.m3u8
 #EXTINF:-1 tvg-id="aqua-teen-hunger-force" tvg-name="Aqua Teen Hunger Force" group-title="Comedy" tvg-logo="https://i.cdn.turner.com/adultswim/big/video/aqua-teen-hunger-force-marathon/marathonStream_athf10.jpg" channel-number="2",Aqua Teen Hunger Force
 https://adultswim-vodlive.cdn.turner.com/live/aqua-teen/stream.m3u8
-#EXTINF:-1 tvg-id="the-venture-bros" tvg-name="The Venture Bros." group-title="Comedy" tvg-logo="https://i.cdn.turner.com/adultswim/big/img/2019/03/26/vbSearch.jpg" channel-number="3",The Venture Bros.
-https://adultswim-vodlive.cdn.turner.com/live/venture-bros/stream.m3u8
 #EXTINF:-1 tvg-id="off-the-air-smalls" tvg-name="Off the Air/Smalls" group-title="Comedy" tvg-logo="https://i.cdn.turner.com/adultswim/big/image-upload/thumbnails/thumb-2_image-15130053723479.jpg" channel-number="4",Off the Air/Smalls
 https://adultswim-vodlive.cdn.turner.com/live/off-the-air/stream.m3u8
 #EXTINF:-1 tvg-id="metalocalypse" tvg-name="Metalocalypse" group-title="Comedy" tvg-logo="https://media.cdn.adultswim.com/uploads/20200430/204301254477-metasite.jpg" channel-number="5",Metalocalypse
@@ -25,9 +23,9 @@ https://adultswim-vodlive.cdn.turner.com/live/infomercials/stream.m3u8
 https://adultswim-vodlive.cdn.turner.com/live/black-jesus/stream.m3u8
 #EXTINF:-1 tvg-id="your-pretty-face-is-going-to-hell" tvg-name="Your Pretty Face Is Going to Hell" group-title="Comedy" tvg-logo="https://i.cdn.turner.com/adultswim/big/video/your-pretty-face-is-going-to-hell-marathon/marathonStream_ypf6.jpg" channel-number="13",Your Pretty Face Is Going to Hell
 https://adultswim-vodlive.cdn.turner.com/live/ypf/stream.m3u8
-#EXTINF:-1 tvg-id="mr-pickles" tvg-name="Mr. Pickles" group-title="Comedy" tvg-logo="https://i.cdn.turner.com/adultswim/big/img/2018/04/18/MrPicklesS02_fbsearchTn.jpg" channel-number="14",Mr. Pickles
+#EXTINF:-1 tvg-id="mr-pickles" tvg-name="Mr. Pickles" group-title="Comedy" tvg-logo="https://i.cdn.turner.com/adultswim/big/img/2018/04/18/MrPicklesS02_fbsearchTn.jpg" channel-number="13",Mr. Pickles
 https://adultswim-vodlive.cdn.turner.com/live/mr-pickles/stream.m3u8
-#EXTINF:-1 tvg-id="squidbillies" tvg-name="Squidbillies" group-title="Comedy" tvg-logo="https://media.cdn.adultswim.com/uploads/20211107/21117198155-SquidbilliesMetaThumb420x236.png" channel-number="15",Squidbillies
+#EXTINF:-1 tvg-id="squidbillies" tvg-name="Squidbillies" group-title="Comedy" tvg-logo="https://media.cdn.adultswim.com/uploads/20211107/21117198155-SquidbilliesMetaThumb420x236.png" channel-number="14",Squidbillies
 https://adultswim-vodlive.cdn.turner.com/live/squidbillies/stream.m3u8
-#EXTINF:-1 tvg-id="check-it-out-with-dr-steve-brule" tvg-name="Check It Out! with Dr. Steve Brule" group-title="Comedy" tvg-logo="https://i.cdn.turner.com/adultswim/big/img/2014/08/22/CheckitOut2.jpg" channel-number="16",Check It Out! with Dr. Steve Brule
+#EXTINF:-1 tvg-id="check-it-out-with-dr-steve-brule" tvg-name="Check It Out! with Dr. Steve Brule" group-title="Comedy" tvg-logo="https://i.cdn.turner.com/adultswim/big/img/2014/08/22/CheckitOut2.jpg" channel-number="15",Check It Out! with Dr. Steve Brule
 https://adultswim-vodlive.cdn.turner.com/live/check-it-out/stream.m3u8
