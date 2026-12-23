@@ -2,7 +2,7 @@ name: Adult Swim + Vidaa + Samsung + Whale + Vizio + Local Now + Xumo + LG + STI
 
 on:
   schedule:
-    - cron: "0 */1 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
     inputs:
       skip_epg:
@@ -10,7 +10,7 @@ on:
         type: boolean
         default: false
       force:
-        description: "Force rebuild even if outputs are < 3 h old"
+        description: "Force rebuild even if outputs are < 50 min old"
         type: boolean
         default: false
 
@@ -59,7 +59,7 @@ jobs:
         id: fresh
         run: |
           FORCE="${{ github.event.inputs.force }}"
-          THRESHOLD=$((6 * 3600))
+          THRESHOLD=$((50 * 60))
           NOW=$(date +%s)
           check() {
             local name="$1"
@@ -214,7 +214,7 @@ jobs:
         id: fresh
         run: |
           FORCE="${{ github.event.inputs.force }}"
-          THRESHOLD=$((6 * 3600))
+          THRESHOLD=$((50 * 60))
           NOW=$(date +%s)
           check() {
             local name="$1"
@@ -374,7 +374,7 @@ jobs:
         id: fresh
         run: |
           FORCE="${{ github.event.inputs.force }}"
-          THRESHOLD=$((6 * 3600))
+          THRESHOLD=$((50 * 60))
           NOW=$(date +%s)
           check() {
             local name="$1"
